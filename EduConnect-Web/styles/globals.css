@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+@source "../app/**/*.{js,jsx,ts,tsx,mdx}";
+@source "../components/**/*.{js,jsx,ts,tsx,mdx}";
+
+@theme {
+  --color-background: #f7f8fb;
+  --color-foreground: #0b1324;
+  --color-card: #ffffff;
+  --color-card-foreground: #0b1324;
+  --color-primary: #5798bf;
+  --color-primary-foreground: #ffffff;
+  --color-brand-primary: #5798bf;
+  --color-brand-primary-hover: #4b89af;
+  --color-brand-primary-light: #eaf4fa;
+  --color-brand-surface: #f4f9fc;
+  --color-secondary: #e2e8f0;
+  --color-secondary-foreground: #0b1324;
+  --color-muted: #eef2f7;
+  --color-muted-foreground: #5b6476;
+  --color-accent: #d97706;
+  --color-accent-foreground: #ffffff;
+  --color-destructive: #dc2626;
+  --color-border: #e2e8f0;
+  --color-input: #e2e8f0;
+  --color-ring: #5798bf;
+  --color-brand-blue: #5798bf;
+  --color-brand-sky: #93c5fd;
+  --color-brand-gray: #eef2f7;
+  --color-brand-amber: #d97706;
+  --color-brand-ink: #0b1324;
+  --shadow-card: 0 1px 3px 0 rgb(15 23 42 / 0.06), 0 1px 2px -1px rgb(15 23 42 / 0.06);
+  --max-width-shell: 1280px;
+  --font-sans: "Space Grotesk", "Manrope", sans-serif;
+  --font-display: "Fraunces", "Space Grotesk", serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: rgba(29, 78, 216, 0.18);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-shell px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-primary;
+  }
+
+  .section-title {
+    @apply text-3xl font-semibold tracking-tight text-foreground sm:text-4xl;
+  }
+
+  .section-copy {
+    @apply text-base leading-7 text-muted-foreground sm:text-lg;
+  }
+
+  .soft-panel {
+    @apply rounded-xl border border-border bg-card shadow-card;
+  }
+
+  .cta-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90;
+  }
+
+  .cta-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-primary px-6 py-3 text-sm font-semibold text-primary transition hover:bg-primary/10;
+  }
+
+  .dashboard-theme {
+    --font-dashboard: "Inter", "Segoe UI", system-ui, sans-serif;
+    font-family: var(--font-dashboard);
+  }
+
+  .portal-sidebar-active {
+    @apply relative border-l-[3px] border-[#5798BF] bg-[#EAF4FA] text-[#0F172A];
+  }
+}

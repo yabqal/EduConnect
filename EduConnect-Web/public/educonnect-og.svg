@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F9FAFB"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="white" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="120" y="132" width="28" height="28" rx="6" fill="#1E4A76"/>
+  <rect x="160" y="132" width="28" height="28" rx="6" fill="#2E7D32"/>
+  <rect x="120" y="172" width="28" height="28" rx="6" fill="#2563EB"/>
+  <rect x="160" y="172" width="28" height="28" rx="6" fill="#D97706"/>
+  <text x="224" y="166" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">EduConnect</text>
+  <text x="120" y="272" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">
+    Learn, Certify, Advance
+  </text>
+  <text x="120" y="332" fill="#1E4A76" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">
+    with Trusted Educators
+  </text>
+  <text x="120" y="414" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="28">
+    Verified institutions, flexible learning modes, and QR-backed digital certificates
+  </text>
+  <rect x="120" y="462" width="244" height="48" rx="10" fill="#1E4A76"/>
+  <text x="186" y="493" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+    Get Started
+  </text>
+  <rect x="824" y="146" width="232" height="292" rx="24" fill="#0F172A"/>
+  <rect x="848" y="184" width="184" height="68" rx="14" fill="#111827"/>
+  <rect x="848" y="268" width="184" height="68" rx="14" fill="#111827"/>
+  <rect x="848" y="352" width="184" height="68" rx="14" fill="#111827"/>
+  <rect x="872" y="206" width="88" height="10" rx="5" fill="#2E7D32"/>
+  <rect x="872" y="288" width="112" height="10" rx="5" fill="#2563EB"/>
+  <rect x="872" y="372" width="132" height="10" rx="5" fill="#D97706"/>
+</svg>
